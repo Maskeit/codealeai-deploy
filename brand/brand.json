@@ -1,6 +1,6 @@
 {
-  "name": "Template APIs",
-  "shortName": "Template test ai api",
+  "name": "Codeale AI",
+  "shortName": "Codeale testing AI apis",
   "description": "Prueba y compara APIs y modelos de IA: respuestas, latencia, tokens y costo.",
   "logo": {
     "light": "logo-light.svg",
@@ -9,6 +9,6 @@
   "icon": "icon.svg",
   "themeColor": "#ffffff",
   "backgroundColor": "#ffffff",
-  "storagePrefix": "templatetesting",
-  "repoUrl": "https://github.com/Maskeit/template-api-test-ai"
+  "storagePrefix": "codealeai",
+  "repoUrl": "https://github.com/Maskeit/codealeai-deploy"
 }
