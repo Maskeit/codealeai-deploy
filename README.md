@@ -31,7 +31,7 @@ cd <nombre-tu-proyecto>-deploy
 
 ## 4. Construir la imagen
 
-Haz push a `main`. El workflow clona el core, añade `brand/`, construye la imagen y la publica en GHCR (privada):
+Haz push a `main`. El workflow clona el core, añade `brand/`, construye la imagen y la publica en GHCR (privada) asegurate de tener habilitado tu Token classig con package write and read:
 
 ```
 ghcr.io/<usuario>/<tu-proyecto>-deploy:latest
